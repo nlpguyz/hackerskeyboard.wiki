@@ -6,9 +6,9 @@ Welcome to the hackerskeyboard wiki!
 3. Custom theme/skins
 
 # How to contribute RIME schemes?
-1. Upload RIME schemes to https://github.com/nlpguyz/rime-depot/files. You may need to fork first. Then, upload to your own fork, and make a pull request to the above repo.
+1. Upload RIME schemes to https://github.com/nlpguyz/rime-depot/tree/master/files. You may need to fork first, and upload to your own fork.
 2. Create the IMDF file as shown in https://github.com/nlpguyz/rime-depot/blob/master/files/README.txt
-3. We will add it to the online install menu after reviewing the schema. Thanks!
+3. Make a pull request to the above rime-depot repository. We will add it to the online install menu after reviewing it. Thanks!
 
 # FAQ
 
