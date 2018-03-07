@@ -11,7 +11,7 @@ Welcome to the hackerskeyboard wiki!
 3. Make a pull request to the above rime-depot repository. We will add it to the online install menu after reviewing it. Thanks!
 
 # How to debug RIME engine
-1. telnet <Phone IP> 1868
+1. `telnet <Phone IP> 1868`
 2. Type "js" to enter Javascript mode 
 3. Access RIME engine as $sys.mRime
 
