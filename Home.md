@@ -10,6 +10,13 @@ Welcome to the hackerskeyboard wiki!
 2. Create the IMDF file as shown in https://github.com/nlpguyz/rime-depot/blob/master/files/README.txt
 3. Make a pull request to the above rime-depot repository. We will add it to the online install menu after reviewing it. Thanks!
 
+# How to debug RIME engine
+1. telnet <Phone IP> 1868
+2. Type "js" to enter Javascript mode 
+3. Access RIME engine as $sys.mRime
+
+See [[RIME API Examples]]
+
 # FAQ
 
 * Android Studio is stuck with indexing or building symbols
