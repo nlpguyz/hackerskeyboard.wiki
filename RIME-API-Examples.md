@@ -13,9 +13,12 @@ Example result
 ```
 
 ## Get selected schemes
+```
 ss = r.get_selected_schema_list()
 print(ss)
+```
 
 ## Select a scheme by ID (using "wubi_pinyin" as an example)
+```
 r.select_schemas(["wubi_pinyin"])
-
+```
